@@ -1,0 +1,19 @@
+# Vivado 中间产物
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+*.jou
+*.log
+
+# Vitis 工作空间与构建缓存
+/.metadata/
+build/
+Debug/
+Release/
+*.elf
+*.bin
+*.bit
